@@ -1,0 +1,94 @@
+body {
+    padding-bottom: 100px;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://fotos.miarroba.com/fo/db8e/256988E9B52868DABB922F68DABB90.png') center/cover no-repeat;
+    color: white;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1050;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-float img {
+    width: 35px;
+    height: 35px;
+}
+
+#carrito {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.talla-select {
+    width: 100px;
+    margin-right: 8px;
+}
+
+.cantidad-input {
+    width: 70px;
+}
+
+
+footer {
+    background-color: #222;
+    color: #ddd;
+    padding: 2rem 1rem;
+}
+
+footer a {
+    color: #66cc66;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/*CSS para el efecto hover*/
+.card-img-hover {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.card-img-hover img {
+    width: 100%;
+    display: block;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.card-img-hover .img-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+.card-img-hover:hover .img-front {
+    opacity: 0;
+}
+
+.card-img-hover:hover .img-back {
+    opacity: 1;
+}

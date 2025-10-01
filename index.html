@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dondy Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="/styles.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="/index.html">
+                <img src="/imagenes/LogoDondy.png" alt="Logo Dondy" width="90" height="60" class="me-2">
+                Dondy Store</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre-nosotros">Sobre Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#catalogo-section">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#carrito-section">Carrito</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contáctanos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1 class="display-4">Tu estilo, nuestra pasión</h1>
+            <p class="lead">Calzado de calidad para cada ocasión.</p>
+            <a href="#catalogo-section" class="btn btn-warning btn-lg">Ver catálogo</a>
+        </div>
+    </section>
+
+    <main class="container my-5">
+        <!-- Filtros y búsqueda -->
+        <section id="catalogo-section" class="mb-5">
+            <h2 class="mb-4 text-center">Catálogo de productos</h2>
+
+            <div class="mb-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div>
+                    <label for="filtro-categoria" class="form-label fw-bold">Filtrar por categoría:</label>
+                    <select id="filtro-categoria" class="form-select d-inline-block" style="width: 180px;">
+                        <option value="all" selected>Todos</option>
+                        <option value="Zapatos Dama">Zapatos Dama</option>
+                        <option value="Zapatos Caballero">Zapatos Hombre</option>
+                        
+                    </select>
+                </div>
+
+                <div>
+                    <label for="buscador" class="form-label fw-bold">Buscar producto:</label>
+                    <input type="search" id="buscador" class="form-control" placeholder="Escribe el nombre..."
+                        style="width: 250px;" />
+                </div>
+            </div>
+
+            <section id="catalogo" class="row" aria-live="polite" aria-atomic="true" role="list"></section>
+        </section>
+
+        <!-- Carrito -->
+        <section id="carrito-section" class="mb-5">
+            <h2 class="mb-4 text-center">Tu carrito de compras</h2>
+            <div id="carrito" class="list-group mb-3" aria-live="polite" aria-atomic="true"></div>
+            <div class="text-center">
+                <p id="total-carrito" class="fs-5 fw-bold"></p>
+                <button id="btn-enviar-pedido" class="btn btn-success" disabled>Enviar pedido por WhatsApp</button>
+            </div>
+        </section>
+
+        <!-- Sobre Nosotros -->
+        <section id="sobre-nosotros" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="mb-4 text-center">Sobre Nosotros</h2>
+                <p class="fs-5 text-center mx-auto" style="max-width: 800px;">
+                    En Dondy, nos apasiona el deporte las prendas de alta calidad que reflejen estilo único.
+                    Con años de experiencia en la industria de la moda y del Deporte, seleccionamos cuidadosamente cada
+                    artículo para
+                    ofrecerte comodidad, durabilidad y las últimas tendencias. Nuestra misión es que te sientas seguro y
+                    fabuloso con cada prenda que elijas.
+                </p>
+                <p class="fs-5 text-center mx-auto" style="max-width: 800px;">
+                    Además, nos comprometemos con la sostenibilidad y el comercio justo, apoyando a proveedores
+                    locales responsables.
+                    Tu satisfacción es nuestra prioridad y estamos aquí para acompañarte en cada paso de tu experiencia
+                    de compra.
+                </p>
+            </div>
+        </section>
+        <br> <!--agregamos un espacio-->
+        <!-- Contacto -->
+        <section id="contacto" class="mb-5">
+            <h2 class="mb-4 text-center">Contáctanos</h2>
+            <form id="form-contacto" class="mx-auto" style="max-width: 600px;" novalidate>
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre completo</label>
+                    <input type="text" class="form-control" id="nombre" required aria-required="true" />
+                    <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control" id="email" required aria-required="true" />
+                    <div class="invalid-feedback">Por favor ingresa un correo válido.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="mensaje" rows="4" required aria-required="true"></textarea>
+                    <div class="invalid-feedback">Por favor escribe tu mensaje.</div>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/573007030556?text=Hola%2C%20estoy%20interesado%20en%20sus%20productos" class="whatsapp-float"
+        target="_blank" aria-label="Chatear por WhatsApp">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+    </a>
+
+    <!-- Footer -->
+    <footer class="text-center text-md-start">
+        <div class="container">
+            <div class="row mb-3">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5>Dondy Store</h5>
+                    <p>Reservas del Parque, Itagui, Colombia<br />Teléfono: +57 300 703 0556<br />Email:
+                        dondystore.contact@gmail.com</p>
+                </div>
+                <div class="col-md-6 d-flex justify-content-center align-items-center gap-3">
+                    <a href="/politicas.html" role="button"
+                        tabindex="0">Políticas de privacidad</a>
+                    <a href="#terminos" onclick="alert('Aquí irían los términos y condiciones.')" role="button"
+                        tabindex="0">Términos y condiciones</a>
+                </div>
+            </div>
+            <p class="small">&copy; 2025 Dondy Store. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/productos.js"></script>
+    <script src="/js/app.js"></script>        
+</body>
+
+</html>
